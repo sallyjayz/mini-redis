@@ -35,7 +35,7 @@ The project follows a clean architecture pattern with separation of concerns:
 
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
+   git clone git@github.com:sallyjayz/mini-redis.git
    cd mini_redis
    ```
 
